@@ -4,8 +4,9 @@ Tampermonkey userscript for `eclass3.cau.ac.kr` (Canvas + LearningX). It plays e
 
 ## Install
 1. Install the [Tampermonkey](https://www.tampermonkey.net/) extension.
-2. Create a new script, paste `cau-eclass-autoplay.user.js`, save.
-3. Open eclass3.cau.ac.kr and click **Start** in the panel at the bottom right.
+2. Allow user scripts: open `chrome://extensions`, click **Details** on Tampermonkey, and turn on **Allow User Scripts**. On Chrome versions before 138, turn on **Developer mode** (top right of `chrome://extensions`) instead. Without this, Tampermonkey scripts do not run.
+3. Create a new script, paste `cau-eclass-autoplay.user.js`, save.
+4. Open eclass3.cau.ac.kr and click **Start** in the panel at the bottom right.
 
 ## Configure
 Edit `COURSES` (Canvas course IDs) and `SPEED` at the top of the script. The site only counts attendance at 2x speed or less.
